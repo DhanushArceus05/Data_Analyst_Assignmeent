@@ -3,7 +3,7 @@
 This repository contains my solutions for the Data Analyst assessment.
 
 ## Links
-
+* **Live Link from Replit:** https://data-analyst-assignmeent--arceusdhanush05.replit.app
 * **Spreadsheet Analysis:** https://docs.google.com/spreadsheets/d/1-cQ7STThZIW8UR2xAfYxOsJDtymQalrmvz8AiVDpWcE/edit?usp=sharing
 
 ## Tools Used
